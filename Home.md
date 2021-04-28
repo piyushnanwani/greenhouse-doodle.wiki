@@ -36,13 +36,13 @@ clone [repo](https://github.com/piyushnanwani/greenhouse-doodle) and install usi
 
 
 ## Project structure
-This project uses React JS to visualize historical data. Following image explains the UI design: 
+This project uses React JS to visualize historical data. The following image explains the UI design: 
 [[design-layout.png]]
 
-Historical data of green house emissions was downloaded from [Kaggle](https://www.kaggle.com/unitednations/international-greenhouse-gas-emissions). Then it's preprocessing was done.This included cleaning the data, renaming headers etc.
- Following image explains complete overview of the project:
+Historical data of greenhouse emissions was downloaded from [Kaggle](https://www.kaggle.com/unitednations/international-greenhouse-gas-emissions). Then its preprocessing was done. This included cleaning the data, renaming headers, etc.
+ The following image explains the complete overview of the project:
 [[logic-data-layer-view.png]]
 
 This project has 2 main parts: 
-1. [Data cleaning]()
-2. [Data visualization]()
+1. [Data cleaning](https://github.com/piyushnanwani/greenhouse-doodle/wiki/Data-cleaning)
+2. [Data visualization](https://github.com/piyushnanwani/greenhouse-doodle/wiki/Data-Visualisation-with-Line-Chart)
