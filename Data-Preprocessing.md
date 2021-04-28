@@ -10,3 +10,6 @@
 * converts CSV to JSON
 * replaces long names like ''carbon_dioxide_co2_emissions_without_land_use_land_use_change_and_forestry_lulucf_in_kilotonne_co2_equivalent'' with "CO2"
 * generates a file with the list of all countries in our dataset. This list will be required in our App. 
+3. So, after running the above script **init.js** using the following command will generate 2 more files in our [data directory](https://github.com/piyushnanwani/greenhouse-doodle/tree/main/src/data). 
+
+    `node init.js`
