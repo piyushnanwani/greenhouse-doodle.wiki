@@ -1,11 +1,45 @@
+
+# Greenhouse doodle
+
+> Visual analytics of greenhouse emissions. 
+
+Screenshot GIFhere
+
+## Why I made greenhouse doodle ?
+
+
 This project was created as part of the interview process at [Blue Sky Analytics](https://github.com/blueskyanalytics)
 
-Greenhouse gas emissions have been increasing significantly. This project can  be used to  analyse how the countries have been polluting the air in last couple of years. 
+Greenhouse gas emissions have been increasing significantly. This project can  be used to  analyze how the countries have been polluting the air in last couple of years. 
 
-This project has 2 data visualisation tools : a line chart and a map. Line chart can be used to analyse the emission (in kilotons) vs year. And the map colors all the countries according to their emissions in a particular year.
+This project has 2 data visualization tools : a line chart and a map. Line chart can be used to analyse the emission (in kilotons) vs year. And the map colors all the countries according to their emissions in a particular year.
 
 
-This project has 2 man parts: 
-1. Data cleaning
-2. Data visualisation
+## Installation
+
+
+clone [repo](https://github.com/piyushnanwani/greenhouse-doodle) and install using -
+
+	npm install
+
+## Run on local
+
+	npm run start
+
+## Build project
+
+	npm run build
+	
+
+
+## Project structure
+This project uses React JS to visualize historical data. Following image explains the UI design: 
 [[design-layout.png]]
+
+Historical data of green house emissions was downloaded from [Kaggle](https://www.kaggle.com/unitednations/international-greenhouse-gas-emissions). Then it's preprocessing was done.This included cleaning the data, renaming headers etc.
+ Following image explains complete overview of the project:
+[[logic-data-layer-view.png]]
+
+This project has 2 main parts: 
+1. [Data cleaning]()
+2. [Data visualization]()
