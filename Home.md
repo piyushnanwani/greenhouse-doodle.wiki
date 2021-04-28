@@ -48,5 +48,5 @@ Historical data of greenhouse emissions was downloaded from [Kaggle](https://www
 </p>
 
 This project has 2 main parts: 
-1. [Data cleaning](https://github.com/piyushnanwani/greenhouse-doodle/wiki/Data-cleaning)
-2. [Data visualization](https://github.com/piyushnanwani/greenhouse-doodle/wiki/Data-Visualisation-with-Line-Chart)
+1. [Data cleaning](https://github.com/piyushnanwani/greenhouse-doodle/wiki/Data-Preprocessing)
+2. Data visualization ( [Part 1](https://github.com/piyushnanwani/greenhouse-doodle/wiki/Data-Visualisation-with-Line-Chart) & [Part 2](https://github.com/piyushnanwani/greenhouse-doodle/wiki/Data-Visualisation-with-SVG-World-Map) )
