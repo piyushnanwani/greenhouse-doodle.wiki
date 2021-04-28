@@ -8,3 +8,4 @@ This project has 2 data visualisation tools : a line chart and a map. Line chart
 This project has 2 man parts: 
 1. Data cleaning
 2. Data visualisation
+[[design-layout.png]]
